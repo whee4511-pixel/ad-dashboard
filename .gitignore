@@ -1,0 +1,45 @@
+# 환경 변수 파일 (중요한 API 키 포함)
+.env
+
+# 구글 API 인증 파일
+credentials.json
+token.json
+
+# Python 캐시
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 가상환경
+venv/
+env/
+ENV/
+.venv
+
+# IDE 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 운영체제 파일
+.DS_Store
+Thumbs.db
+
+# Streamlit 캐시
+.streamlit/
+
+# 데이터 파일 (개인정보 보호)
+data/
+*.csv
+*.xlsx
+
+# 로그 파일
+*.log
+
+# 임시 파일
+*.tmp
+temp/
